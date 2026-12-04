@@ -1,7 +1,7 @@
 name: kds-uptime
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/5 * * * *"  # every 5 min
   workflow_dispatch:
     inputs:
       test_alert:
